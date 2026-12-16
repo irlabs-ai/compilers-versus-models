@@ -1,0 +1,17 @@
+{
+  "cpu": 1,
+  "id": "reader-replay-01",
+  "mode": "replay",
+  "original_manifest_sha256": "8c0dbce21ba11f05706620e372c47cf7054dd31dc59b29647e16942c3f3a5de3",
+  "parts": [
+    {
+      "bytes": 30025824,
+      "file": "evidence-001.part",
+      "sha256": "4ce54cd4daf2bb5e1ef96e3fded90d2c745adf36a77e69bda4236198c3300a54"
+    }
+  ],
+  "reader_method_sha256": "d2eaded6348df5d03751e23fe930eedc6516705467db5e7dad56d61efc6a0c4e",
+  "records_sha256": "b9eacd9be6431aab2d312f9ea0c68f28858cb58f77b89623bf6d61fac4be1382",
+  "rules_sha256": "54be8163847fd93c6e932b34b5d51fe42a873277fd4658469d7e1bb0abedc66d",
+  "workload": "webp-green"
+}

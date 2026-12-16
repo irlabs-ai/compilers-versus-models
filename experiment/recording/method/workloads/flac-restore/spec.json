@@ -1,0 +1,13 @@
+{
+  "name": "flac-restore",
+  "symbol": "FLAC__fixed_restore_signal",
+  "mixes": [
+    "low-order",
+    "high-order",
+    "mixed-blocks"
+  ],
+  "model_symbols": [
+    "memcpy"
+  ],
+  "contract": "SysV x86-64 void FLAC__fixed_restore_signal(const int32_t *residual, uint32_t length, uint32_t order, int32_t *data). Decode a FLAC fixed-predictor subframe, orders 0 through 4. Distinct residual and output arrays. data[-order..-1] holds chronological warm-up samples, data[0..length-1] receives reconstructed samples. All accesses and intermediates within upstream-defined range (signed 32-bit arithmetic does not overflow, length <= INT_MAX); length may be zero. Must preserve warm-ups and input, including residual. In measurements, fixed-order and mixed-order subframes of smooth and irregular signed PCM are restored. Standard libc memcpy is available. No alignment stronger than int32_t."
+}

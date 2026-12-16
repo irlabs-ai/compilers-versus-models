@@ -1,0 +1,32 @@
+{
+  "scope": "one pass per already timed binary after registered ordinary, ABI, native, memory, trace and applicable proof gates; retain both original timing confidence limits",
+  "timing_margin": 1.02,
+  "native": {
+    "ordinary_address_space_MiB": 256,
+    "wide_parser_address_space_GiB": 6,
+    "sparse_CSC_address_space_GiB": 48,
+    "cpu_seconds": 45,
+    "accelerated_parser_cpu_seconds": 2,
+    "wall_seconds": 55,
+    "parser_restart_batches_per_seed": 64,
+    "trace": "native one-shot instruction breakpoints; identical output, exit status, ELF and constrained relocations",
+    "wide_coverage": "credit only after a true native prefix traversal on the target and both GCC references, or a directly parsed small fixture"
+  },
+  "proof": {
+    "original_limits": "../register.json",
+    "linear_solver_ms_each": 12000,
+    "narrow_identity_attempts": 32,
+    "narrow_identity_solver_ms_each": 700,
+    "conjunct_split_max_leaves": 32,
+    "search_invariant_proposals_per_binary": 1,
+    "fresh_proof_wall_seconds": 21600,
+    "direct_bitvector_solver_ms_each": 12000,
+    "endpoint_partitions": 4,
+    "registered_phase_limits": "25 s Z3, 60 s cvc5, depth 180, 12000 steps per fragment",
+    "quotient_substitutions_per_leaf": 4,
+    "quotient_lemma_solver_ms_each": 12000
+  },
+  "human": "The primary unattended campaign allows zero new human schema proposals. Bundled byte-bound certificates and one automatic scan proposal are eligible.",
+  "outcome": "confirmed native witness overrides proof and coverage; otherwise all mandatory gates including every scored new lane must pass. Reference disagreement, process or solver limits, and unsupported certificates retain explicit inconclusive obligations.",
+  "fresh_campaign": "One added proof and trace application per distinct timed ELF per workload. An interrupted application retains its reservation and is inconclusive. Each slot is judged on its own registered gates and paired timing."
+}

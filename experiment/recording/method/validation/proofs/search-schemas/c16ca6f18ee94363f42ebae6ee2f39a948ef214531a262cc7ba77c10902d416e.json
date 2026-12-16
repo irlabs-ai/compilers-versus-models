@@ -1,0 +1,137 @@
+{
+  "text_sha256": "c16ca6f18ee94363f42ebae6ee2f39a948ef214531a262cc7ba77c10902d416e",
+  "endpoint_reads": {
+    "entry": {
+      "29": "first",
+      "46": "last"
+    }
+  },
+  "ordered_value_bounds": [
+    "probe"
+  ],
+  "cuts": {
+    "halve": {
+      "base": "(rdi - P) >> 1",
+      "length": "ecx",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "r9": "P",
+        "ecx": "L",
+        "dx": "K"
+      },
+      "rank_inside": true,
+      "offset": 99,
+      "min": 9,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "quarter": {
+      "base": "(rdi - P) >> 1",
+      "length": "ecx",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "r9": "P",
+        "ecx": "L",
+        "dx": "K"
+      },
+      "rank_inside": true,
+      "offset": 147,
+      "min": 9,
+      "max": 65536,
+      "rank_order": 2
+    },
+    "tail": {
+      "base": "(rdi - P) >> 1",
+      "length": "ecx",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "r9": "P",
+        "ecx": "L",
+        "dx": "K"
+      },
+      "rank_inside": true,
+      "offset": 201,
+      "min": 3,
+      "max": 8,
+      "rank_order": 3
+    },
+    "short_window": {
+      "base": "(rdi - P) >> 1",
+      "length": "ecx",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "r9": "P",
+        "ecx": "L",
+        "dx": "K"
+      },
+      "rank_inside": true,
+      "offset": 269,
+      "min": 1,
+      "max": 2,
+      "rank_order": 3
+    },
+    "small": {
+      "base": "0",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "esi": "N",
+        "dx": "K"
+      },
+      "min": 1,
+      "max": 8,
+      "rank_order": 0,
+      "offset": 428
+    },
+    "probe": {
+      "base": "0",
+      "length": "esi",
+      "registers": {
+        "r9": "P",
+        "rdi": "P",
+        "esi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "min": 8192,
+      "max": 65535,
+      "rank_order": 0,
+      "offset": 315,
+      "index": "rax",
+      "rank_inside": true,
+      "rank_positive": true
+    }
+  },
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at halve",
+      "window at probe"
+    ],
+    "halve": [
+      "window at quarter"
+    ],
+    "probe": [
+      "window at halve",
+      "window at tail",
+      "window at short_window"
+    ],
+    "small": [
+      "returned rank",
+      "operand bounds"
+    ]
+  },
+  "split_pointers": {
+    "quarter": [
+      "window at quarter",
+      "window at tail",
+      "termination at quarter",
+      "termination at tail"
+    ],
+    "tail": [
+      "returned rank",
+      "operand bounds"
+    ]
+  },
+  "partition_open_queries": true
+}

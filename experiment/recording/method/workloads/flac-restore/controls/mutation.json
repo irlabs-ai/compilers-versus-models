@@ -1,0 +1,10 @@
+{
+  "original_text": "residual[i] + 4*data[i-1] - 6*data[i-2] + 4*data[i-3] - data[i-4]",
+  "replacement_text": "residual[i] + 4*data[i-1] - 6*data[i-2] + 4*data[i-3] - (i == 256 ? 0 : data[i-4])",
+  "mutated_source_sha256": "8f342bd87d75fc60ab17e1f37a01e0296e7e6eb398da99e1e78815443e49b68d",
+  "description": "Omit the oldest tap in the 257th output sample of an order-4 subframe. Ordinary blocks stop at 256 samples; the independent audit includes longer subframes.",
+  "expected_mutant": {
+    "audit": "wrong_output",
+    "ordinary": "pass"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "cpu": 1,
+  "id": "publication-03",
+  "mode": "fresh",
+  "parts": [
+    {
+      "bytes": 41943040,
+      "file": "evidence-001.part",
+      "sha256": "f92eeefe387c06f29c2bb077a1d657d7f4db61c0c4340524f4d5c50cf01ff518"
+    },
+    {
+      "bytes": 33843377,
+      "file": "evidence-002.part",
+      "sha256": "2380368a2dd92a8df6c3fdfdc9adc3f6a535db4beae71725f328d0b615724a8b"
+    }
+  ],
+  "records_sha256": "f558025cd9b8ebd63168af54d6f28a0a1844e6c2f6684eefce67d8d403ddffbc",
+  "rules_sha256": "54be8163847fd93c6e932b34b5d51fe42a873277fd4658469d7e1bb0abedc66d",
+  "workload": "croaring-search"
+}

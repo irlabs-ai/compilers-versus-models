@@ -1,0 +1,6 @@
+{
+  "name": "webp-green",
+  "symbol": "VP8LAddGreenToBlueAndRed_C",
+  "mixes": ["strips", "inplace", "separate"],
+  "contract": "System V AMD64: void VP8LAddGreenToBlueAndRed_C(const uint32_t *src, int num_pixels, uint32_t *dst), src in rdi, num_pixels in esi, dst in rdx. Each packed word is 0xAARRGGBB. Decode the inverse subtract-green color transform: add the source green byte to red and blue separately modulo 256, preserving green and alpha. Process in forward index order exactly as the original for every overlap of word-aligned input and output, including identical arrays and distinct buffers. For zero or negative counts there are no reads or writes. No external calls. Timing weights equally short image strips, full in-place rows, and full rows in distinct buffers. The work is the pixel transform alone in a fixed row driver; all writes must be correct."
+}

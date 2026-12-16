@@ -1,0 +1,16 @@
+{
+  "project": "RoaringBitmap/CRoaring",
+  "release": "v2.1.0",
+  "license": "Apache-2.0 OR MIT",
+  "urls": {
+    "LICENSE": "https://raw.githubusercontent.com/RoaringBitmap/CRoaring/v2.1.0/LICENSE",
+    "array_util.h": "https://raw.githubusercontent.com/RoaringBitmap/CRoaring/v2.1.0/include/roaring/array_util.h"
+  },
+  "files_sha256": {
+    "LICENSE": "f8e1f16a3f22e001b44ae9b12625420b9a0c4dbb7ec0e9f83b6a3d38a9525411",
+    "array_util.h": "2b050821f5a751d25c34b5446b9f7e26da6be1cee835b1462a3987e09bdfcfa8"
+  },
+  "source_symbol": "binarySearch",
+  "target_sha256": "d5991328d4d9204055325e603a1f9f051f6e5b3b288b1299738cfe54cb266a67",
+  "extraction": "Verbatim function definition, with <stdint.h> and original upstream file retained. Removed inline for an externally linkable C definition."
+}

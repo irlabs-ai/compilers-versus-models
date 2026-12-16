@@ -1,0 +1,76 @@
+{
+  "text_sha256": "19af386217f5fa1f9f419a07b0ad514c578b88b9368bf753670d69c147049513",
+  "ordered_value_bounds": [],
+  "cuts": {
+    "half": {
+      "base": "(rdi - P) >> 1",
+      "length": "esi",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "rax": "P",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 222,
+      "min": 5,
+      "max": 65536,
+      "rank_order": 0
+    },
+    "quarter": {
+      "base": "(rdi - P) >> 1",
+      "length": "esi",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "rax": "P",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 29,
+      "min": 5,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "tail": {
+      "base": "(rdi - P) >> 1",
+      "length": "esi",
+      "registers": {
+        "rdi": "P + 2 * B",
+        "rax": "P",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 92,
+      "min": 2,
+      "max": 4,
+      "rank_order": 2
+    }
+  },
+  "endpoint_reads": {
+    "entry": {
+      "190": "first",
+      "194": "last",
+      "177": "first"
+    }
+  },
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at half",
+      "window at tail"
+    ],
+    "half": [
+      "window at quarter"
+    ]
+  },
+  "split_pointers": {
+    "quarter": [
+      "window at quarter",
+      "termination at quarter"
+    ],
+    "half": [
+      "window at quarter"
+    ]
+  },
+  "partition_open_queries": true,
+  "partition_open_rank_bands": true
+}

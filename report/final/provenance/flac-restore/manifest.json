@@ -1,0 +1,15 @@
+{
+  "cpu": 1,
+  "id": "publication-03",
+  "mode": "fresh",
+  "parts": [
+    {
+      "bytes": 9094612,
+      "file": "evidence-001.part",
+      "sha256": "d8f45603c3950937b059cb13fd0712b0a4f21f412fc7df98235dc57ed705e7e4"
+    }
+  ],
+  "records_sha256": "e46feea61593121d6d18b7b5b69ec690afd6c241dc983d75a33e3a40dd8b8224",
+  "rules_sha256": "54be8163847fd93c6e932b34b5d51fe42a873277fd4658469d7e1bb0abedc66d",
+  "workload": "flac-restore"
+}

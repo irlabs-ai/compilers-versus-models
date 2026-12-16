@@ -1,0 +1,5 @@
+# zlib Adler-32
+
+The target includes the unmodified zlib 1.3.1 implementation. The roster varies the optimization level of this target translation unit. The fixed driver calls only `adler32_z`. A model can replace that one symbol. The original zlib checksum seeds, update order and unaligned byte buffers apply. [Upstream file hashes](upstream/SOURCE.json) · [License](upstream/LICENSE)
+
+The independent Python oracle evaluates the two modular sums with unbounded intermediate integers. The ordinary, audit and Memcheck streams cover null initialization, empty nonnull buffers, high seeds, lengths surrounding 16 and 5,552 bytes, and zero, all-ones and random contents. Single-call checks also compare the complete input after the call. A planted defect duplicates the first byte of each input pair in the unrolled loop. The timing driver repeats calls over a fixed working set of short, mixed or long records, and emits the last checksum and accumulated return values. Each phase uses a different seed. The comparison measures the checksum with a common `-O2` driver. Earlier whole-program Adler draws could replace the record loop itself and answer a different question.

@@ -1,0 +1,77 @@
+{
+  "text_sha256": "da6fb7d5cb47edb8b7e0771768e06ea97457d3543e60c9ddade291d078444e3e",
+  "endpoint_reads": {
+    "entry": {
+      "45": "first",
+      "59": "last"
+    }
+  },
+  "cuts": {
+    "quarter": {
+      "base": "r8",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "r8": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 85,
+      "min": 5,
+      "max": 65536,
+      "rank_order": 0
+    },
+    "two_pairs": {
+      "base": "r8",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "r8": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 158,
+      "min": 3,
+      "max": 4,
+      "rank_order": 1
+    },
+    "pair": {
+      "base": "r8",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "r8": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 225,
+      "min": 2,
+      "max": 2,
+      "rank_order": 1
+    },
+    "single": {
+      "base": "r8",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "r8": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 269,
+      "min": 1,
+      "max": 1,
+      "rank_order": 1
+    }
+  },
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at quarter",
+      "window at two_pairs",
+      "window at pair",
+      "window at single"
+    ]
+  },
+  "partition_open_queries": true
+}

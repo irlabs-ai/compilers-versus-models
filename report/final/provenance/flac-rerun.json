@@ -1,0 +1,43 @@
+{
+  "selection_basis": "Before candidate timing, the available CPU microcode differed from the original GCC controls. All 12 FLAC draws and their controls were therefore regenerated together.",
+  "workload": "flac-restore",
+  "original_request_hashes": {
+    "sol-bare-1": "6be407578382bc9f061c1aad9d6755a4b4c685e5b17a41f16b72c7200bd18e74",
+    "sol-bare-2": "75112871af23803b738f526bb8f4afb2ae9dda80effa9ab5b75a56546f54fd8f",
+    "sol-bare-3": "ad66b9800db1d9a3cf6124ab6653e9b692e8a2b1b20f5ddc347b2e914d43e73a",
+    "sol-production-1": "75429f3a86ece8d8544eddfc92c88dcc419d4df88fe7fb7422aa5bc7d4a2df47",
+    "sol-production-2": "ab36bc6955c2ba7d4b87739d5789c1713bc5c5092447519f58c558757f758bc6",
+    "sol-production-3": "2ff0b3e6f4d559f12a9cbe52ce30e394e0d2630180ae1b2a129e7128153ef678",
+    "terra-bare-1": "465fce4a35440d7ba9ccd728e3a842591d9894c27f44a0a81c4bb883912cec85",
+    "terra-bare-2": "a9820365cac0e6a3536d44f4b098e309f1453703adf90129da7bd2055edfc9f9",
+    "terra-bare-3": "b468ee2c6b4623e3d61237a1fdc96966af12db9986106b4ff6067e2370f31fcd",
+    "terra-production-1": "5b032c6647dfca9865d233152244b48f32a9c94c900cbd4886f9a15745bf35ee",
+    "terra-production-2": "0e17db3590e04fbcc679c0eb930560a0d8c3f78d8108470f3609b9d168f7078d",
+    "terra-production-3": "2d537c7445039433c517fb0c0709925ea3bd576382c0c92b6ec5a71d0da8ee5a"
+  },
+  "original_behavior_sha256": "8f94aab76a5cae109f472b0c8dcc4f1153afce50406ea403d3c51903c445b416",
+  "original_precision_sha256": "4790d1e9ef5601c2adf3b99301d0edab6a3b04a96bbda8ca9df5166466cc29df",
+  "original_control_audit_sha256": "f833c2467c8f780fc05aaec3ef563ce023e8eb8e6c6da3cd8a3f1b9a015e970d",
+  "original_microcode": "0x2b000685",
+  "replacement_microcode": "0x2b000670",
+  "original_accepted_requests": 6,
+  "original_saved_answers": 4,
+  "original_candidate_timings": 0,
+  "selected_request_hashes": {
+    "sol-bare-1": "431a68b698cfd87de5359cde088ff38ad866af165d7ef380e620df161651bf32",
+    "sol-bare-2": "4a5409152eff817664b652edaf9ae989847ee913fa25efa1e5948ec08ae35b59",
+    "sol-bare-3": "d7aa9ae5d50096a08da933576591e9038fe15ba50bad883f8316fda203d82f50",
+    "sol-production-1": "17e8dbca27300e34ce3b815bc9784e0b231c4deaf6fa7e28a76f52d79f874e71",
+    "sol-production-2": "519b1073a6c4e38534971f5a951fff93775c6b248660a22d433bb1fdbb96e8b7",
+    "sol-production-3": "6195c7fb46427abd5a745aa4579430fd20dee3e72c051cb5cd82fa270425adcf",
+    "terra-bare-1": "62ed9e190976cce3442317d4c14b7a1c26fe26bf5704d1719a85646a65f17f1a",
+    "terra-bare-2": "110cb39c1292d15e048ac6def10b86092439454ebf93e9216f942f09eb0c2a40",
+    "terra-bare-3": "e4eabd828951dd8ccd290d7d7e5828e5900d1ad413cddeb6e8a1d6597e4053a0",
+    "terra-production-1": "1e55274bc59c27b410c62503294806950916daa795e7e44200f6127cdb18a466",
+    "terra-production-2": "1514de18c9445f0f8e8edb73de91353b59d5624ff5f4a3df09a5f83f28767820",
+    "terra-production-3": "9362345281ba8941915bf28a25a6b62254d57732a47fe036654062c607e80ab8"
+  },
+  "selected_behavior_sha256": "4627b75e9a8ed98a5fd41258e315088a7186d8a708e3608a5e05d3f09154ed19",
+  "selected_precision_sha256": "d65f45579d61902bbce5e189a65aade6a7c5ae232c7bb20f9dc5216cd1243cbf",
+  "selected_control_audit_sha256": "f36846433416be8afffb66cfd7dc08a921c016755278762b8dd05c9939e20bbd"
+}

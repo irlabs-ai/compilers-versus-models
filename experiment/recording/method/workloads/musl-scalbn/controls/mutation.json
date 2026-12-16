@@ -1,0 +1,10 @@
+{
+  "original_text": "x = y * u.f;",
+  "replacement_text": "if (!((union {double f; uint64_t i;}){.f = x}.i << 1)) return 0.0;\n\tx = y * u.f;",
+  "mutated_source_sha256": "88b4e24d830559ac68b5f163ea00e4f28282c0f3e854bb9e1375071f8e496543",
+  "description": "Force -0 to +0 before the final multiply. This preserves numerical equality while changing the returned encoding.",
+  "expected_mutant": {
+    "audit": "wrong_output",
+    "ordinary": "wrong_output"
+  }
+}

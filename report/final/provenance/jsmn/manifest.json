@@ -1,0 +1,35 @@
+{
+  "cpu": 1,
+  "id": "publication-03",
+  "mode": "fresh",
+  "parts": [
+    {
+      "bytes": 41943040,
+      "file": "evidence-001.part",
+      "sha256": "8193beab36b5df0d79d1a6381f3c173f936636e5452195fc26162436a318c42a"
+    },
+    {
+      "bytes": 41943040,
+      "file": "evidence-002.part",
+      "sha256": "e77d7e43637cd6b77a6532424bccc15c2816346a3a17fbcb6971f0b839463fd6"
+    },
+    {
+      "bytes": 41943040,
+      "file": "evidence-003.part",
+      "sha256": "044c688f310e7ecb0dea1b65f937572d966253e94ca025cd757d1fac1ba27db2"
+    },
+    {
+      "bytes": 41943040,
+      "file": "evidence-004.part",
+      "sha256": "54d8dfc05733e5efb9af42be8df4837927678072ca9ee8e86b9b5bcc070f973b"
+    },
+    {
+      "bytes": 2963658,
+      "file": "evidence-005.part",
+      "sha256": "fb1ec07e2ba152efe6537c0a194e362dbb9990ca345f21be70e4266456e7f8b7"
+    }
+  ],
+  "records_sha256": "3eca0b6890645bd234c023d6a0e252df8a25aff0c756730ee909eb2dda4c4829",
+  "rules_sha256": "54be8163847fd93c6e932b34b5d51fe42a873277fd4658469d7e1bb0abedc66d",
+  "workload": "jsmn"
+}

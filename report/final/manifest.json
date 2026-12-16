@@ -1,0 +1,14 @@
+{
+  "evidence": {
+    "adler32": "571a064b28c733921c3f010d2c9e570db40e063529ed9754d1f3ee295831b5e1",
+    "bzip2": "e3bf90bebed898bf0b25d25918a25625cdf4f61b86c73f701a502b9c790e15ab",
+    "croaring-search": "fcdb999e85dbc27111b8a19e9f81c55e52a68a7e53a758dce57bdfb6b5fec080",
+    "csparse-dfs": "77047d3be08c06211bc7e979de7831c28da3de38d35bb0d3bf84681cb39f58be",
+    "flac-restore": "bbd83a6007d7f069c95aa9bd99b57b34230c4008c47628fdab97768e1fb2cdd8",
+    "jsmn": "50c1788e67b26bc1c76341383d5463349de312ad7f982a5382ae57cf9d68613f",
+    "mini-gmp-addmul": "2947712d6dd262de830305bfdb96001534931cba55b67f847d4383db795b62f3",
+    "musl-scalbn": "a171d856b1bda72847cfea9d69a6f29ea0ac24282acd999907d3c30274c8c0f5",
+    "webp-green": "33f3b64af443458ac97fc7fcf0b2e8a22a57613cd976a612c5b9eb7ff13a9fb5"
+  },
+  "flac_selection_sha256": "22a8b24bae69a03dec73d417f93de79d5daea151033f3c199f2853143524fa95"
+}

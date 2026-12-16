@@ -1,0 +1,7 @@
+{
+  "name": "croaring-search",
+  "symbol": "binarySearch",
+  "mixes": ["small", "random", "nearby"],
+  "isa": "scalar",
+  "contract": "System V AMD64: int32_t binarySearch(const uint16_t *array, int32_t lenarray, uint16_t ikey), pointer in rdi, count in esi, key in dx, signed return in eax. The integer dataset is a sorted, strictly increasing Roaring array of 0 to 65536 uint16 values. Return the index of an exact match, otherwise -(insertion_index+1), including -1 for an empty array. Do not alter the array or read outside its bounds. No external calls. Timed mixes equally weight small sorted arrays, larger arrays queried in random order, and larger arrays queried near the previous key."
+}

@@ -1,0 +1,41 @@
+{
+  "text_sha256": "e6c6c43aff08ab1a4248f9c68e2c76ca39654798cd4ceb7bab1937c9f6b7dea7",
+  "cuts": {
+    "quarter": {
+      "base": "rcx",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rcx": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 28,
+      "min": 5,
+      "max": 65536,
+      "rank_order": 0
+    },
+    "pairs": {
+      "base": "rcx",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rcx": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 87,
+      "min": 2,
+      "max": 4,
+      "rank_order": 1
+    }
+  },
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at pairs",
+      "window at quarter"
+    ]
+  },
+  "partition_open_queries": true
+}

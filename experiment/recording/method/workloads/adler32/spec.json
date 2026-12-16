@@ -1,0 +1,5 @@
+{
+  "name": "adler32", "symbol": "adler32_z", "mixes": ["short", "mixed", "long"],
+  "cflags": ["-DZ_SOLO"],
+  "contract": "zlib 1.3.1 Adler-32 checksum update. SysV AMD64: unsigned long adler32_z(unsigned long seed, const unsigned char *data, size_t len). Return the 32-bit Adler-32 checksum, zero extended to unsigned long. The two 16-bit halves of seed are canonical residues modulo 65521. For each input byte, add it to the lower residue, then add that updated residue to the upper, both modulo 65521. Return (upper << 16) | lower. A non-null empty range retains seed. A null pointer with length zero returns 1. A non-null range can be unaligned and ends precisely at len; preserve its bytes. Short, mixed and long length families are weighted equally. Baseline x86-64 including SSE2. No external calls required."
+}

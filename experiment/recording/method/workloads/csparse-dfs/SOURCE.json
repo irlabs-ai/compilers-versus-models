@@ -1,0 +1,15 @@
+{
+  "project": "CSparse (SuiteSparse)",
+  "version": "CSparse 4.3.2, SuiteSparse v7.10.1",
+  "base_url": "https://raw.githubusercontent.com/DrTimothyAldenDavis/SuiteSparse/v7.10.1/CSparse/",
+  "paths": {
+    "cs.h": "Include/cs.h",
+    "cs_dfs.c": "Source/cs_dfs.c",
+    "License.txt": "Doc/License.txt"
+  },
+  "sha256": {
+    "cs_dfs.c": "b0ab6f6e49313c22c7ad6d5a014268748c40b2d9572f48ef238d4eb2471cdd18",
+    "License.txt": "860590b6bc331e88731d870e1f0d9353550c5cee336f8887507e82265935ad9e",
+    "cs.h": "64e5fb59b44c428187139a3670c8d8c38d36a40d60f3160d001854b9c74e0b64"
+  }
+}

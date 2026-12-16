@@ -1,0 +1,49 @@
+{
+  "text_sha256": "f0766c4550ff9c90385a588e5198996e07c719594fe26a694bb2d38a6b993892",
+  "cuts": {
+    "quarter": {
+      "base": "(rax - P) >> 1",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "P + 2 * B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 24,
+      "min": 5,
+      "max": 65536,
+      "rank_order": 0
+    },
+    "pairs": {
+      "base": "(rax - P) >> 1",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "P + 2 * B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "offset": 78,
+      "min": 2,
+      "max": 4,
+      "rank_order": 1
+    }
+  },
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at pairs",
+      "window at quarter"
+    ]
+  },
+  "split_pointers": {
+    "quarter": [
+      "window at quarter",
+      "window at pairs",
+      "termination at pairs",
+      "termination at quarter"
+    ]
+  },
+  "partition_open_queries": true
+}

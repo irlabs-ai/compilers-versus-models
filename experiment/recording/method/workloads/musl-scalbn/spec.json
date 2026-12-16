@@ -1,0 +1,10 @@
+{
+  "name": "musl-scalbn",
+  "symbol": "bench_scalbn",
+  "mixes": [
+    "ordinary-scales",
+    "normal-edges",
+    "gradual-underflow"
+  ],
+  "contract": "System V x86-64 ABI double bench_scalbn(double x, int n). Return binary64 x times 2**n with exactly the behavior of the original for every binary64 encoding and signed 32-bit exponent under round-to-nearest/ties-to-even, masked exceptions, and gradual underflow (FTZ/DAZ off). Preserve sign of zero and infinity and x86-64 NaN sign/payload, quiet signaling NaNs. Preserve sticky flags that were already set; match invalid/overflow/underflow/inexact status from the original. No errno observation. Inputs include normals with small scales, widely separated normal exponents, transitions into/out of the subnormal range, zeros, infinities and NaNs. No external functions or data."
+}

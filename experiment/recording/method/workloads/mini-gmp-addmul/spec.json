@@ -1,0 +1,4 @@
+{
+  "name": "mini-gmp-addmul", "symbol": "mpn_addmul_1", "mixes": ["short", "medium", "long"], "cflags": ["-DNDEBUG"],
+  "contract": "GNU mini-gmp 6.3.0 unsigned multiply-accumulate, not the assembly-tuned GMP library. x86-64 System V LP64: unsigned long mpn_addmul_1(unsigned long *rp, const unsigned long *up, long n, unsigned long vl). n >= 1; limbs are least significant first, 64 bits each. Add vl times the n-limb input integer to the n-limb destination, write its low n limbs back to rp and return the single high carry limb in rax. Support distinct buffers, exact aliasing and permitted partial overlap with rp below up. Only access the n limbs of each operand. No external calls. Workloads cover short, medium and long limb arrays."
+}

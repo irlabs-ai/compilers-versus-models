@@ -1,0 +1,20 @@
+{
+  "project": "GNU GMP mini-gmp",
+  "version": "6.3.0",
+  "source_archive": "https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz",
+  "archive_sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+  "archive_prefix": "gmp-6.3.0/",
+  "files": {
+    "mini-gmp.c": "mini-gmp/mini-gmp.c",
+    "mini-gmp.h": "mini-gmp/mini-gmp.h",
+    "COPYING.LESSERv3": "COPYING.LESSERv3",
+    "COPYINGv3": "COPYINGv3"
+  },
+  "sha256": {
+    "COPYING.LESSERv3": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+    "mini-gmp.h": "54ec9383fdf6103a0e22bde2663ca8eb420338015839b663e0eccee103afae99",
+    "mini-gmp.c": "378a9731eb6fd69b93fa074172f79be4089c813365613e414f4da4923dcbda52",
+    "COPYINGv3": "e6037104443f9a7829b2aa7c5370d0789a7bda3ca65a0b904cdc0c2e285d9195"
+  },
+  "target_extraction": "Original mpn_addmul_1 function and five macro definitions GMP_LIMB_BITS, GMP_HLIMB_BIT, GMP_LLIMB_MASK, GMP_ULONG_BITS and gmp_umul_ppmm, with the upstream file notice, mini-gmp.h, <assert.h> and <limits.h>. The corpus supplies n >= 1; the build uses NDEBUG."
+}

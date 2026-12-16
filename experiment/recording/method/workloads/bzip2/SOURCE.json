@@ -1,0 +1,12 @@
+{
+  "archive": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+  "archive_sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+  "files": {
+    "LICENSE": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3",
+    "bzlib.h": "6ac62e811669598ee30c9e1c379b9e627f6ff17a5a3dc1e0b4fa8b8ea75e580d",
+    "bzlib_private.h": "c0cda4f35ee1f2d54c9beacd524f8d28e0dbf8494aca30d854af3f143af4341b",
+    "compress.c": "75995bd6e8c5f1e1dad05178f3cf53137df99ce860a1984324f78591f28deed3"
+  },
+  "upstream": "https://sourceware.org/bzip2/",
+  "version": "1.0.8"
+}

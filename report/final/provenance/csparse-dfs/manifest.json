@@ -1,0 +1,15 @@
+{
+  "cpu": 1,
+  "id": "publication-03",
+  "mode": "fresh",
+  "parts": [
+    {
+      "bytes": 24873715,
+      "file": "evidence-001.part",
+      "sha256": "5fc560c5ba4d066ef9c37949f246e7bc58b45580c1cc3384ff615aa8b957733d"
+    }
+  ],
+  "records_sha256": "efbd1e46db93ffbb23d29fc9016474ab600119d1395b7f8ca7fd9de39f51753d",
+  "rules_sha256": "54be8163847fd93c6e932b34b5d51fe42a873277fd4658469d7e1bb0abedc66d",
+  "workload": "csparse-dfs"
+}

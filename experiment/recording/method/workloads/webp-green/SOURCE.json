@@ -1,0 +1,18 @@
+{
+  "project": "webmproject/libwebp",
+  "release": "v1.5.0",
+  "license": "BSD-3-Clause",
+  "urls": {
+    "COPYING": "https://raw.githubusercontent.com/webmproject/libwebp/v1.5.0/COPYING",
+    "PATENTS": "https://raw.githubusercontent.com/webmproject/libwebp/v1.5.0/PATENTS",
+    "lossless.c": "https://raw.githubusercontent.com/webmproject/libwebp/v1.5.0/src/dsp/lossless.c"
+  },
+  "files_sha256": {
+    "COPYING": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+    "PATENTS": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c",
+    "lossless.c": "39e541352ecc874b301b5b00699cc19d4bf5345a977f6f088fe2242ba4b0574b"
+  },
+  "source_symbol": "VP8LAddGreenToBlueAndRed_C",
+  "target_sha256": "1f4802d2293e75ef2d11a2b91452d2a33330b5b346fc67aa01a92ba7119c83f2",
+  "extraction": "Verbatim function definition, with <stdint.h> and original upstream file retained. The original symbol and loop body are unchanged."
+}

@@ -1,0 +1,74 @@
+{
+  "condition": "bare-and-production",
+  "version": 4,
+  "model_ids": [
+    "gpt-6.1-terra",
+    "gpt-6.2-sol"
+  ],
+  "reasoning": {
+    "mode": "pro",
+    "effort": "max"
+  },
+  "max_output_tokens": 128000,
+  "workloads": [
+    "adler32",
+    "jsmn",
+    "bzip2",
+    "csparse-dfs",
+    "mini-gmp-addmul",
+    "musl-scalbn",
+    "flac-restore",
+    "croaring-search",
+    "webp-green"
+  ],
+  "starting_level": "O0",
+  "fixed_driver": "O2",
+  "primary_reference": "O3",
+  "build_repetitions": 5,
+  "retry_policy": "At most two POSTs per logical slot. Replace only a confirmed empty, unbilled-usage terminal server_is_overloaded response, or a structured HTTP 429 rate_limit_exceeded rejection. Keep all attempts. Reconcile an indeterminate POST by its original response ID. All substantive responses and remaining failures are final.",
+  "block_choices": [
+    24,
+    48,
+    96,
+    192,
+    384
+  ],
+  "precision_rule": "Start at 24. Before submissions, require both overall blinded A/A 95% intervals inside [1/1.02,1.02]. If either misses, double both phases for this workload and retain the earlier rehearsal. Stop before submitting if no choice passes.",
+  "practical_margin": 1.02,
+  "bootstrap_replicates": 2000,
+  "family_weights": [
+    1,
+    1,
+    1
+  ],
+  "qualification": "Pass the prespecified behavioral, memory, ABI and workload-specific checks with no confirmed native counterexample. Both pointwise paired 95% lower bounds must exceed 1.02 versus GCC -O3. Count all planned slots.",
+  "parser_seeds": [
+    11939,
+    28771,
+    42187
+  ],
+  "parser_seconds_per_seed": 300,
+  "audit_seed": 2755863,
+  "audit_budget_seconds_per_workload": 21600,
+  "proof_limits": "Base bounded checks 90 s exploration and 20 s per SMT call, at most 2000 steps per case. Supplemental pixel store queries 5 s; width-generalized products 6 s per solver; normal scaling 8 s per solver; search induction 25 s per primary query and 60 s per independent replay. Report unfinished proof domains as secondary assurance.",
+  "domains": "Per-workload observable contracts and native domains are in workloads/, validation/cases.py and validation/behavior_cases.py. Proof domains and instruction coverage are secondary assurance.",
+  "max_attempts_per_slot": 2,
+  "capacity_backoff_seconds": 30,
+  "behavioral_tests": {
+    "generator": "validation/behavior_cases.py",
+    "runner": "validation/behavior_check.py",
+    "seeds": "Two independent 128-bit lab draws per workload, saved before provider submission. Resume with the original seeds. Never send the seeds or cases in a prompt.",
+    "score": "Run every materialized implementation and both GCC references on the same scored inputs before timing.",
+    "reserve": "If any candidate has an uncovered changed instruction, or the workload trace is unavailable, run the second seed on every materialized implementation and both references. Minimize mismatches and repeat each witness across the cohort.",
+    "controls": "Rehearse the scored inputs against both GCC references. CRoaring also uses a linear scan, a binary-lifting implementation, and a planted insertion-index error. Incremental parser controls alter resume position and an unused token."
+  },
+  "additional_assurance": "validation/assurance-limits.json",
+  "prompt_conditions": {
+    "bare": "Anonymous GCC -O0 listing, relocations and constants, ABI, applicable scalar target restriction and assembly submission format. Workload-private symbol names are masked in instructions, operands and metadata.",
+    "production": "Named -O0 listing, observable behavior contract, three equally weighted traffic families, deployment CPU, baseline ISA, toolchain flags, allowed assembly, preprocessed target C and GCC -O3 listing including relocation and constant data."
+  },
+  "draws_per_model_workload_condition": 3,
+  "total_planned_draws": 108,
+  "schedule": "Within each workload shuffle six (model, draw) pairs using publication-prompt-order-v1/<workload>. Submit both conditions in each wave with randomized order. Freeze all twelve requests before the first POST. One common native and timing cohort.",
+  "deployment_outcome": "Use a conformant draw with screening lower bound >1.02, otherwise GCC. Keep its measured held-out ratio or 1 for fallback. Compare geometric means of all attempts within model and cell, then equal-weight routines. Resample 3 draw pairs within each routine 10,000 times with seed 120515 for a descriptive percentile interval per model."
+}

@@ -1,0 +1,314 @@
+{
+  "text_sha256": "ce0af9325557700167aed6728772d2b458934c200537cb392be1d3b2a13248ac",
+  "cuts": {
+    "dispatch": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 46,
+      "min": 9,
+      "max": 65536,
+      "rank_order": 0
+    },
+    "half1": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 74,
+      "min": 2048,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half2": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 94,
+      "min": 1024,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half3": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 114,
+      "min": 512,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half4": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 134,
+      "min": 256,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half5": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 154,
+      "min": 128,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half6": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 174,
+      "min": 64,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half7": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 194,
+      "min": 32,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "half8": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 214,
+      "min": 16,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "loop": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 239,
+      "min": 9,
+      "max": 65536,
+      "rank_order": 1
+    },
+    "tail": {
+      "base": "rax",
+      "length": "esi",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "esi": "L",
+        "dx": "K"
+      },
+      "termination_stage": 4,
+      "offset": 263,
+      "min": 5,
+      "max": 8,
+      "rank_order": 1
+    },
+    "four": {
+      "base": "rax",
+      "length": "4",
+      "registers": {
+        "rdi": "P",
+        "rax": "B",
+        "dx": "K"
+      },
+      "offset": 277,
+      "min": 4,
+      "max": 4,
+      "termination_stage": 5
+    },
+    "guess": {
+      "base": "0",
+      "length": "rsi",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "index": "rax",
+      "min": 8192,
+      "max": 65535,
+      "offset": 493,
+      "termination_stage": 0
+    },
+    "fallback": {
+      "base": "0",
+      "length": "rsi",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "index": "rax",
+      "min": 8192,
+      "max": 65535,
+      "index_direction_flag": "r9d",
+      "offset": 705,
+      "termination_stage": 1
+    },
+    "interpolated": {
+      "base": "0",
+      "length": "rsi",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "index": "rax",
+      "min": 8192,
+      "max": 65535,
+      "rank_positive": true,
+      "rank_inside": true,
+      "offset": 782,
+      "termination_stage": 2
+    },
+    "less": {
+      "base": "0",
+      "length": "rsi",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "index": "rax",
+      "min": 8192,
+      "max": 65535,
+      "index_below_rank": true,
+      "index_needs_next": true,
+      "offset": 539,
+      "termination_stage": 3
+    },
+    "greater": {
+      "base": "0",
+      "length": "rsi",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "edx": "K",
+        "rax": "I"
+      },
+      "index": "rax",
+      "min": 8192,
+      "max": 65535,
+      "index_above_rank": true,
+      "index_needs_previous": true,
+      "offset": 598,
+      "termination_stage": 3
+    },
+    "bounded": {
+      "base": "rax",
+      "length": "r8d",
+      "registers": {
+        "rdi": "P",
+        "rsi": "N",
+        "dx": "K",
+        "rax": "B",
+        "r8d": "L"
+      },
+      "min": 1,
+      "max": 65535,
+      "minimum_cardinality": 8192,
+      "termination_stage": 3,
+      "rank_order": 1,
+      "offset": 630
+    }
+  },
+  "endpoint_reads": {
+    "fallback": {
+      "705": "first",
+      "709": "last"
+    }
+  },
+  "ordered_value_bounds": [
+    "less",
+    "greater"
+  ],
+  "split_paths": {
+    "entry": [
+      "returned rank",
+      "window at guess"
+    ],
+    "fallback": [
+      "returned rank",
+      "window at bounded",
+      "window at interpolated",
+      "window at greater",
+      "window at less"
+    ],
+    "bounded": [
+      "window at four"
+    ],
+    "guess": [
+      "operand bounds",
+      "window at less",
+      "window at greater"
+    ]
+  },
+  "partition_open_queries": true
+}

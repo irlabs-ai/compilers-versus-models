@@ -1,0 +1,9 @@
+{
+  "name": "bzip2",
+  "symbol": "generateMTFValues",
+  "mixes": ["text", "records", "random"],
+  "isa": "scalar",
+  "cflags": ["-fno-strict-aliasing"],
+  "model_symbols": ["makeMaps_e"],
+  "contract": "bzip2 1.0.8 move-to-front and zero-run encoding stage. Fixed driver presents sorted blocks from repetitive prose, structured binary records and incompressible bytes. System V x86-64, scalar integer instructions only: void generateMTFValues(EState *s). EState offsets in bytes: ptr 56 (uint32_t*), block 64 (uint8_t*), mtfv 72 (uint16_t*), nblock 108 (int32_t), nInUse 124 (int32_t), inUse 128 (256 bytes), unseqToSeq 384 (256 bytes), nMTF 668 (int32_t), mtfFreq 672 (258 int32_t). The immutable function void makeMaps_e(EState *s) maps the nonzero inUse entries (one byte per symbol) to consecutive byte codes in ascending symbol order, stores these entries in unseqToSeq, and sets nInUse. All 1..900000 input positions in ptr are in sorted cyclic-rotation order. The corresponding preceding symbol is block[(ptr[i]+nblock-1)%nblock]. ptr and mtfv start at the same address. Produce bzip2's exact move-to-front ranks with RUNA/RUNB for zero runs, end-of-block marker, symbol frequencies and nMTF. Preserve unused map entries, frequencies beyond EOB, array bytes beyond the emitted 16-bit sequence, input bytes and all other EState fields. Input arrays have no required padding. The fixed driver restores the original pointer array before each call. SSE/SIMD, extra external calls and out-of-bounds accesses are outside this workload's contract."
+}
